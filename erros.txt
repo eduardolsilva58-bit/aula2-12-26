@@ -1,0 +1,10 @@
+erro 1: Faltou "async" na função.
+erro 2: "ID" deveria ser "id".
+erro 5: Faltou "await" antes de fetch(url).
+erro 7: A condição deveria ser if (!resposta.ok). 
+erro 8: Faltou await e os parênteses em resposta.json().
+erro 13: titulo deveria ser title.
+erro 15: Faltou declarar erro no "catch".
+erro 15: a variavel erro não foi declarada.
+erro 11: faltou o await de resposta.json()
+erro no html, nao estava linkado!
